@@ -12,7 +12,7 @@
         "en": "Engineering multi-tenant web applications, operational dashboards, and high-speed static/SSR sites with strict role-based boundaries."
       },
       "stack": ["PHP", "Laravel", "JavaScript", "TypeScript", "Astro", "Tailwind CSS", "MySQL", "REST API"],
-      "evidenceSlugs": ["vss-surveillance-platform", "ag-420-gas-analyzer", "techop-id", "orion-studio", "smart-attendance-ai"]
+      "evidenceSlugs": ["vss-surveillance-platform", "techop-id", "smart-attendance-ai"]
     },
     {
       "id": "mobile-android",
@@ -26,7 +26,7 @@
         "en": "Native Android engineering in Kotlin and Jetpack Compose utilizing clean MVVM architecture, offline caching, and push workflows."
       },
       "stack": ["Kotlin", "Jetpack Compose", "Flutter", "Dart", "MVVM", "Room DB", "CameraX", "Firebase FCM", "REST API"],
-      "evidenceSlugs": ["smart-attendance-ai", "parent-notifications", "kepalqu", "salat-detection", "cerita-rakyat-nusantara"]
+      "evidenceSlugs": ["smart-attendance-ai", "salat-detection", "cerita-rakyat-nusantara"]
     },
     {
       "id": "iot-realtime",
@@ -40,7 +40,7 @@
         "en": "Bridging field hardware sensors over MQTT brokers into reliable relational/time-series storage and live browser telemetry consoles."
       },
       "stack": ["MQTT", "WebSockets", "PHP Worker", "MySQL", "Device Provisioning", "Multi-tenant Isolation"],
-      "evidenceSlugs": ["vss-surveillance-platform", "ag-420-gas-analyzer"]
+      "evidenceSlugs": ["vss-surveillance-platform"]
     },
     {
       "id": "ai-computer-vision",
@@ -54,7 +54,7 @@
         "en": "Training YOLO11 object detection pipelines, face recognition with liveness validation, and quantizing TFLite models for on-device Android inference."
       },
       "stack": ["Python", "YOLO11", "TensorFlow Lite", "OpenCV", "Face Recognition", "Liveness Check"],
-      "evidenceSlugs": ["vss-surveillance-platform", "smart-attendance-ai", "yolo11-detection", "salat-detection"]
+      "evidenceSlugs": ["vss-surveillance-platform", "smart-attendance-ai", "salat-detection"]
     },
     {
       "id": "product-design",
@@ -68,7 +68,7 @@
         "en": "Structuring user flows, token-driven design systems, interactive Figma prototypes, and WCAG 2.2 AA accessibility compliance."
       },
       "stack": ["Figma", "Design Tokens", "Information Architecture", "Prototyping", "WCAG 2.2 AA"],
-      "evidenceSlugs": ["techop-id", "orion-studio", "parent-notifications", "cerita-rakyat-nusantara"]
+      "evidenceSlugs": ["techop-id", "salat-detection", "cerita-rakyat-nusantara"]
     },
     {
       "id": "delivery-docs",
@@ -82,7 +82,7 @@
         "en": "Shipping every product with written architecture specifications, client-ready operational documentation, and automated verification checks."
       },
       "stack": ["PRD & ADR Writing", "Mermaid Diagrams", "Git Flow", "Playwright", "CI Readiness"],
-      "evidenceSlugs": ["vss-surveillance-platform", "ag-420-gas-analyzer", "yolo11-detection", "smart-attendance-ai"]
+      "evidenceSlugs": ["vss-surveillance-platform", "smart-attendance-ai", "techop-id"]
     }
   ]
 }

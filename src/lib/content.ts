@@ -5,6 +5,7 @@ import capabilitiesData from "@/content/data/capabilities.json";
 import processData from "@/content/data/process.json";
 import packagesData from "@/content/data/packages.json";
 import usesData from "@/content/data/uses.json";
+import certificatesData from "@/content/data/certificates.json";
 
 export type WorkEntry = CollectionEntry<"work">;
 export type NoteEntry = CollectionEntry<"notes">;
@@ -48,6 +49,10 @@ export function getWizardConfig() {
 
 export function getUses() {
   return usesData.categories;
+}
+
+export function getCertificates() {
+  return certificatesData.items;
 }
 
 export function formatMetricValue(val: string): { display: string; isTodo: boolean } {

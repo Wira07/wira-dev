@@ -36,7 +36,7 @@
     "statusTitle": "AVAILABILITY",
     "workSectionLabel": "01 / SELECTED WORK",
     "workSectionTitle": "Structured case studies — problem framing, architectural trade-offs, and verified outcomes.",
-    "workViewAll": "All 10 case studies",
+    "workViewAll": "All 5 case studies",
     "capLabel": "02 / CAPABILITY MATRIX",
     "capTitle": "Technical claims always anchored to shipped case evidence.",
     "capViewAll": "View full capability matrix",
@@ -129,7 +129,23 @@
     "dicodingSub": "20 verified courses & certifications from Dicoding Indonesia covering Android, Kotlin, Jetpack Compose, Flutter, Dart, Java, C, Web, AI, SOLID, Git, and UX Design.",
     "dicodingCountLabel": "Certificates",
     "ctaTitle": "Looking for a reliable technical partner for web, Android, IoT, or AI?",
-    "portraitAlt": "Portrait of Wira Sukma Saputra, Software & Product Engineer"
+    "portraitAlt": "Portrait of Wira Sukma Saputra, Software & Product Engineer",
+    "certGallery": {
+      "title": "Certificates & Credentials Gallery",
+      "subtitle": "National programs, BNSP/Certiport competencies, Figma/Laravel training, and 20 Dicoding certificates — click any card to inspect all slides.",
+      "countLabel": "Certificates",
+      "slideSingle": "1 Image",
+      "slidesSuffix": "Slides",
+      "hint": "Hover to pause · Click any card to inspect slides",
+      "closeLabel": "Close certificate preview",
+      "prevSlide": "Previous slide",
+      "nextSlide": "Next slide",
+      "credentialLabel": "Credential ID",
+      "viewCert": "View Slides",
+      "rowLeftAria": "Certificate row scrolling left",
+      "rowRightAria": "Certificate row scrolling right",
+      "modalAria": "Full certificate preview"
+    }
   },
   "engage": {
     "title": "Engagement Packages & Brief Wizard",

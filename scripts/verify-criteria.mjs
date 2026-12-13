@@ -39,20 +39,14 @@ const requiredPaths = [
   "robots.txt",
   "rss.xml",
   "og/default.png",
-  "og/ag-420-gas-analyzer.png",
   "cv.pdf",
   "capability-deck.pdf"
 ];
 
 const workSlugs = [
   "vss-surveillance-platform",
-  "ag-420-gas-analyzer",
   "smart-attendance-ai",
-  "parent-notifications",
-  "kepalqu",
   "techop-id",
-  "orion-studio",
-  "yolo11-detection",
   "salat-detection",
   "cerita-rakyat-nusantara"
 ];

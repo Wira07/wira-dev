@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
-const ROUTES_TO_AUDIT = ["/", "/work", "/work/vss-surveillance-platform", "/work/ag-420-gas-analyzer", "/capabilities", "/process", "/notes", "/about", "/engage", "/uses", "/en/"];
+const ROUTES_TO_AUDIT = ["/", "/work", "/work/vss-surveillance-platform", "/work/smart-attendance-ai", "/capabilities", "/process", "/notes", "/about", "/engage", "/uses", "/en/"];
 
 test.describe("Wira Sukma Saputra — Acceptance Criteria Suite", () => {
   test("Navigation across primary routes renders H1 cleanly", async ({ page }) => {
@@ -35,13 +35,12 @@ test.describe("Wira Sukma Saputra — Acceptance Criteria Suite", () => {
   test("Work page category filtering filters cards dynamically", async ({ page }) => {
     await page.goto("/work");
     const allCards = page.locator("[data-work-card]");
-    await expect(allCards).toHaveCount(10);
+    await expect(allCards).toHaveCount(5);
 
     await page.locator('[data-work-filter="iot"]').click();
     const visibleCards = page.locator("[data-work-card]:not([hidden])");
-    await expect(visibleCards).toHaveCount(2);
+    await expect(visibleCards).toHaveCount(1);
     await expect(visibleCards.nth(0)).toContainText("Video Surveillance System (VSS)");
-    await expect(visibleCards.nth(1)).toContainText("AG-420 ADI Gas Analyzer");
   });
 
   test("VSS case study renders 9-image gallery and lightbox navigation", async ({ page }) => {
@@ -64,12 +63,12 @@ test.describe("Wira Sukma Saputra — Acceptance Criteria Suite", () => {
     await expect(dialog).toBeVisible();
 
     const search = page.locator("#cmd-search-input");
-    await search.fill("AG-420");
+    await search.fill("Smart Attendance");
     const visibleOptions = page.locator('#cmd-results button[role="option"]:not([hidden])');
-    await expect(visibleOptions.first()).toContainText("AG-420 ADI Gas Analyzer");
+    await expect(visibleOptions.first()).toContainText("Smart Attendance AI");
 
     await page.keyboard.press("Enter");
-    await expect(page).toHaveURL(/\/work\/ag-420-gas-analyzer\/?$/);
+    await expect(page).toHaveURL(/\/work\/smart-attendance-ai\/?$/);
   });
 
   test("Brief Wizard step progression, validation, and submission work cleanly", async ({ page }) => {
@@ -103,7 +102,7 @@ test.describe("Wira Sukma Saputra — Acceptance Criteria Suite", () => {
   });
 
   test("Axe accessibility audit has 0 serious/critical violations on core routes (Dark & Light)", async ({ page }) => {
-    const auditRoutes = ["/", "/work", "/work/vss-surveillance-platform", "/work/ag-420-gas-analyzer", "/engage"];
+    const auditRoutes = ["/", "/work", "/work/vss-surveillance-platform", "/work/smart-attendance-ai", "/engage"];
     const waitSettledTheme = async (theme: "dark" | "light") => {
       const expectedRgb = theme === "dark" ? "rgb(10, 11, 13)" : "rgb(246, 245, 241)";
       await expect(page.locator("html")).toHaveAttribute("data-theme", theme);

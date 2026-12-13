@@ -127,6 +127,50 @@
   animation-play-state: paused;
 }
 
+@keyframes certMarqueeLeft {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes certMarqueeRight {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.cert-marquee-mask {
+  mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+}
+
+.cert-marquee-track-left {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: certMarqueeLeft 62s linear infinite;
+}
+
+.cert-marquee-track-right {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: certMarqueeRight 66s linear infinite;
+}
+
+.cert-marquee-row:hover .cert-marquee-track-left,
+.cert-marquee-row:focus-within .cert-marquee-track-left,
+.cert-marquee-row:hover .cert-marquee-track-right,
+.cert-marquee-row:focus-within .cert-marquee-track-right {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -140,8 +184,14 @@
     transition-duration: 0.15s !important;
   }
 
-  .marquee-track {
+  .marquee-track,
+  .cert-marquee-track-left,
+  .cert-marquee-track-right {
     animation: none !important;
+  }
+
+  .cert-marquee-row {
+    overflow-x: auto;
   }
 }
 

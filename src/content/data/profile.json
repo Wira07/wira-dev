@@ -132,44 +132,47 @@
   "certifications": [
     {
       "org": "Bangkit Academy 2023",
-      "title": "Cloud Computing Learning Path (Google, Gojek, Tokopedia, Traveloka)",
+      "title": "Mobile Development Learning Path (Google, GoTo, Traveloka)",
       "year": "2023",
-      "logo": "/images/logos/bangkit-logo.jpg"
+      "logo": "/images/logos/bangkit-logo.jpg",
+      "certId": "bangkit-mobile-2023"
     },
     {
       "org": "Dicoding Indonesia",
       "title": "Android Developer & Jetpack Compose Expert Path (20 Sertifikasi Terverifikasi)",
       "year": "2023–2024",
-      "logo": "/images/logos/dicoding-logo.png"
+      "logo": "/images/logos/dicoding-logo.png",
+      "certId": "dicoding-android-expert"
     },
     {
       "org": "IT Festival UNIKU",
       "title": "Juara 2 Kompetisi UI/UX Figma Tingkat Kabupaten Kuningan",
       "year": "2022",
-      "logo": ""
+      "logo": "",
+      "certId": ""
     }
   ],
   "dicodingCourses": [
-    { "title": "Introduction to Financial Literacy", "org": "Dicoding" },
-    { "title": "Belajar Membuat Aplikasi Flutter untuk Pemula", "org": "Dicoding" },
-    { "title": "Memulai Pemrograman dengan Dart", "org": "Dicoding" },
-    { "title": "Belajar Dasar AI", "org": "Dicoding" },
-    { "title": "Menjadi Android Developer Expert", "org": "Dicoding" },
-    { "title": "Memulai Pemrograman Dengan C", "org": "Dicoding" },
-    { "title": "Memulai Pemrograman Dengan Java", "org": "Dicoding" },
-    { "title": "Belajar Dasar UX Design", "org": "Dicoding" },
-    { "title": "Belajar Fundamental Aplikasi Android", "org": "Dicoding" },
-    { "title": "Belajar Pengembangan Aplikasi Android Intermediate", "org": "Dicoding" },
-    { "title": "Belajar Membuat Aplikasi Android dengan Jetpack Compose", "org": "Dicoding" },
-    { "title": "Belajar Membuat Aplikasi Android untuk Pemula", "org": "Dicoding" },
-    { "title": "Memulai Pemrograman dengan Kotlin", "org": "Dicoding" },
-    { "title": "Memulai Dasar Pemrograman untuk Menjadi Pengembang Software", "org": "Dicoding" },
-    { "title": "Belajar Prinsip Pemrograman SOLID", "org": "Dicoding" },
-    { "title": "Pengenalan ke Logika Pemrograman (Programming Logic 101)", "org": "Dicoding" },
-    { "title": "Belajar Dasar Git dengan GitHub", "org": "Dicoding" },
-    { "title": "Belajar Membuat Front-End Web untuk Pemula", "org": "Dicoding" },
-    { "title": "Belajar Dasar Pemrograman JavaScript", "org": "Dicoding" },
-    { "title": "Belajar Dasar Pemrograman Web", "org": "Dicoding" }
+    { "title": "Introduction to Financial Literacy", "org": "Dicoding", "certId": "dicoding-financial-literacy" },
+    { "title": "Belajar Membuat Aplikasi Flutter untuk Pemula", "org": "Dicoding", "certId": "dicoding-flutter-pemula" },
+    { "title": "Memulai Pemrograman dengan Dart", "org": "Dicoding", "certId": "dicoding-dart" },
+    { "title": "Belajar Dasar AI", "org": "Dicoding", "certId": "dicoding-dasar-ai" },
+    { "title": "Menjadi Android Developer Expert", "org": "Dicoding", "certId": "dicoding-android-expert" },
+    { "title": "Memulai Pemrograman Dengan C", "org": "Dicoding", "certId": "dicoding-c" },
+    { "title": "Memulai Pemrograman Dengan Java", "org": "Dicoding", "certId": "dicoding-java" },
+    { "title": "Belajar Dasar UX Design", "org": "Dicoding", "certId": "dicoding-ux-design" },
+    { "title": "Belajar Fundamental Aplikasi Android", "org": "Dicoding", "certId": "dicoding-android-fundamental" },
+    { "title": "Belajar Pengembangan Aplikasi Android Intermediate", "org": "Dicoding", "certId": "dicoding-android-intermediate" },
+    { "title": "Belajar Membuat Aplikasi Android dengan Jetpack Compose", "org": "Dicoding", "certId": "dicoding-android-compose" },
+    { "title": "Belajar Membuat Aplikasi Android untuk Pemula", "org": "Dicoding", "certId": "dicoding-android-pemula" },
+    { "title": "Memulai Pemrograman dengan Kotlin", "org": "Dicoding", "certId": "dicoding-kotlin" },
+    { "title": "Memulai Dasar Pemrograman untuk Menjadi Pengembang Software", "org": "Dicoding", "certId": "dicoding-pengembang-software" },
+    { "title": "Belajar Prinsip Pemrograman SOLID", "org": "Dicoding", "certId": "dicoding-solid" },
+    { "title": "Pengenalan ke Logika Pemrograman (Programming Logic 101)", "org": "Dicoding", "certId": "dicoding-logic-101" },
+    { "title": "Belajar Dasar Git dengan GitHub", "org": "Dicoding", "certId": "dicoding-git-github" },
+    { "title": "Belajar Membuat Front-End Web untuk Pemula", "org": "Dicoding", "certId": "dicoding-frontend-pemula" },
+    { "title": "Belajar Dasar Pemrograman JavaScript", "org": "Dicoding", "certId": "dicoding-javascript" },
+    { "title": "Belajar Dasar Pemrograman Web", "org": "Dicoding", "certId": "dicoding-dasar-web" }
   ]
 }
 

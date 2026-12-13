@@ -36,7 +36,7 @@
     "statusTitle": "STATUS OPERASIONAL",
     "workSectionLabel": "01 / KARYA PILIHAN",
     "workSectionTitle": "Studi kasus terstruktur — masalah, keputusan arsitektur, dan hasil nyata.",
-    "workViewAll": "Semua 10 studi kasus",
+    "workViewAll": "Semua 5 studi kasus",
     "capLabel": "02 / MATRIKS KAPABILITAS",
     "capTitle": "Klaim kemampuan yang selalu tertaut ke bukti produksi.",
     "capViewAll": "Jelajahi seluruh kapabilitas",
@@ -129,7 +129,23 @@
     "dicodingSub": "20 kelas & sertifikasi terverifikasi dari Dicoding Indonesia mencakup Android, Kotlin, Jetpack Compose, Flutter, Dart, Java, C, Web, AI, SOLID, Git, dan UX Design.",
     "dicodingCountLabel": "Sertifikat",
     "ctaTitle": "Butuh partner teknis untuk proyek web, Android, IoT, atau AI?",
-    "portraitAlt": "Potret Wira Sukma Saputra, Software & Product Engineer"
+    "portraitAlt": "Potret Wira Sukma Saputra, Software & Product Engineer",
+    "certGallery": {
+      "title": "Galeri Sertifikat & Kredensial",
+      "subtitle": "Koleksi sertifikat nasional, kompetensi BNSP/Certiport, pelatihan Figma/Laravel, hingga 20 kelas Dicoding — klik sertifikat mana saja untuk membuka pratinjau slide lengkap.",
+      "countLabel": "Sertifikat",
+      "slideSingle": "1 Gambar",
+      "slidesSuffix": "Slide",
+      "hint": "Arahkan kursor untuk menjeda · Klik kartu untuk detail slide",
+      "closeLabel": "Tutup pratinjau sertifikat",
+      "prevSlide": "Halaman sebelumnya",
+      "nextSlide": "Halaman berikutnya",
+      "credentialLabel": "ID Kredensial",
+      "viewCert": "Lihat Slide",
+      "rowLeftAria": "Baris sertifikat bergerak ke kiri",
+      "rowRightAria": "Baris sertifikat bergerak ke kanan",
+      "modalAria": "Pratinjau lengkap sertifikat"
+    }
   },
   "engage": {
     "title": "Jalur Kolaborasi & Brief Wizard",

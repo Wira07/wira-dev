@@ -1,0 +1,376 @@
+---
+import type { Locale } from "@/lib/i18n";
+import { t } from "@/lib/i18n";
+import { getCertificates } from "@/lib/content";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const certificates = getCertificates();
+const row1 = certificates.filter((c) => c.row === 1);
+const row2 = certificates.filter((c) => c.row === 2);
+const row1Loop = [...row1, ...row1];
+const row2Loop = [...row2, ...row2];
+const firstCert = certificates[0];
+const slideSingleLabel = t(locale, "about.certGallery.slideSingle");
+const slidesSuffixLabel = t(locale, "about.certGallery.slidesSuffix");
+const viewCertLabel = t(locale, "about.certGallery.viewCert");
+const credLabel = t(locale, "about.certGallery.credentialLabel");
+---
+
+<section class="border-b border-[var(--line)] py-12 md:py-16 overflow-hidden">
+  <div class="studio-container">
+    <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <h2 class="mono-label text-[var(--accent)]">{t(locale, "about.certGallery.title")}</h2>
+        <p class="mt-2 max-w-2xl text-sm text-[var(--text-dim)]">{t(locale, "about.certGallery.subtitle")}</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5 self-start sm:self-auto">
+        <span class="rounded-[var(--radius-sm)] border border-[var(--line)] bg-[var(--surface)] px-3 py-1 font-mono text-xs text-[var(--accent)]">
+          {certificates.length} {t(locale, "about.certGallery.countLabel")}
+        </span>
+      </div>
+    </div>
+    <p class="mt-2 font-mono text-xs text-[var(--text-dim)]">{t(locale, "about.certGallery.hint")}</p>
+  </div>
+
+  <div class="mt-7 space-y-4">
+    <div class="cert-marquee-row cert-marquee-mask overflow-hidden py-1" aria-label={t(locale, "about.certGallery.rowLeftAria")}>
+      <div class="cert-marquee-track-left gap-4 px-4">
+        {
+          row1Loop.map((cert, idx) => {
+            const isClone = idx >= row1.length;
+            const slideText =
+              cert.slides.length === 1 ? slideSingleLabel : `${cert.slides.length} ${slidesSuffixLabel}`;
+            return (
+              <button
+                type="button"
+                data-cert-open={cert.id}
+                tabindex={isClone ? -1 : undefined}
+                aria-hidden={isClone ? "true" : undefined}
+                class="group flex w-[250px] sm:w-[290px] shrink-0 cursor-pointer flex-col overflow-hidden rounded-[var(--radius-lg)] border border-[var(--line)] bg-[var(--surface)] text-left transition-all duration-300 hover:-translate-y-0.5 hover:border-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+              >
+                <div class="relative flex aspect-[16/11] w-full items-center justify-center overflow-hidden border-b border-[var(--line)] bg-white/95 p-2">
+                  <img
+                    src={cert.thumb.src}
+                    alt={cert.title}
+                    width={cert.thumb.width}
+                    height={cert.thumb.height}
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+                  />
+                  <span class="pointer-events-none absolute right-2 top-2 rounded-[var(--radius-sm)] border border-black/15 bg-black/75 px-2 py-0.5 font-mono text-[10px] font-medium text-white backdrop-blur-sm">
+                    {slideText}
+                  </span>
+                </div>
+                <div class="flex flex-1 flex-col justify-between gap-2 p-3.5">
+                  <div>
+                    <div class="flex items-center justify-between gap-2 font-mono text-[11px] text-[var(--text-dim)]">
+                      <span class="truncate">{cert.org}</span>
+                      <span class="shrink-0">{cert.date}</span>
+                    </div>
+                    <div class="mt-1.5 line-clamp-2 min-h-[2.5rem] text-sm font-semibold leading-snug text-[var(--text)] group-hover:text-[var(--accent)]">
+                      {cert.title}
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between border-t border-[var(--line)]/60 pt-2 font-mono text-[11px] text-[var(--accent)]">
+                    <span>{viewCertLabel}</span>
+                    <span aria-hidden="true">↗</span>
+                  </div>
+                </div>
+              </button>
+            );
+          })
+        }
+      </div>
+    </div>
+
+    <div class="cert-marquee-row cert-marquee-mask overflow-hidden py-1" aria-label={t(locale, "about.certGallery.rowRightAria")}>
+      <div class="cert-marquee-track-right gap-4 px-4">
+        {
+          row2Loop.map((cert, idx) => {
+            const isClone = idx >= row2.length;
+            const slideText =
+              cert.slides.length === 1 ? slideSingleLabel : `${cert.slides.length} ${slidesSuffixLabel}`;
+            return (
+              <button
+                type="button"
+                data-cert-open={cert.id}
+                tabindex={isClone ? -1 : undefined}
+                aria-hidden={isClone ? "true" : undefined}
+                class="group flex w-[250px] sm:w-[290px] shrink-0 cursor-pointer flex-col overflow-hidden rounded-[var(--radius-lg)] border border-[var(--line)] bg-[var(--surface)] text-left transition-all duration-300 hover:-translate-y-0.5 hover:border-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+              >
+                <div class="relative flex aspect-[16/11] w-full items-center justify-center overflow-hidden border-b border-[var(--line)] bg-white/95 p-2">
+                  <img
+                    src={cert.thumb.src}
+                    alt={cert.title}
+                    width={cert.thumb.width}
+                    height={cert.thumb.height}
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+                  />
+                  <span class="pointer-events-none absolute right-2 top-2 rounded-[var(--radius-sm)] border border-black/15 bg-black/75 px-2 py-0.5 font-mono text-[10px] font-medium text-white backdrop-blur-sm">
+                    {slideText}
+                  </span>
+                </div>
+                <div class="flex flex-1 flex-col justify-between gap-2 p-3.5">
+                  <div>
+                    <div class="flex items-center justify-between gap-2 font-mono text-[11px] text-[var(--text-dim)]">
+                      <span class="truncate">{cert.org}</span>
+                      <span class="shrink-0">{cert.date}</span>
+                    </div>
+                    <div class="mt-1.5 line-clamp-2 min-h-[2.5rem] text-sm font-semibold leading-snug text-[var(--text)] group-hover:text-[var(--accent)]">
+                      {cert.title}
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between border-t border-[var(--line)]/60 pt-2 font-mono text-[11px] text-[var(--accent)]">
+                    <span>{viewCertLabel}</span>
+                    <span aria-hidden="true">↗</span>
+                  </div>
+                </div>
+              </button>
+            );
+          })
+        }
+      </div>
+    </div>
+  </div>
+
+  {firstCert && (
+    <dialog
+      id="cert-lightbox"
+      aria-label={t(locale, "about.certGallery.modalAria")}
+      data-certificates={JSON.stringify(certificates)}
+      data-credential-label={credLabel}
+      class="m-auto w-[min(95vw,1080px)] max-h-[92vh] rounded-[var(--radius-lg)] border border-[var(--line)] bg-[var(--surface)] p-0 text-[var(--text)] shadow-2xl backdrop:bg-black/80 backdrop:backdrop-blur-sm"
+    >
+      <div class="flex items-start justify-between gap-4 border-b border-[var(--line)] px-4 py-3.5 sm:px-5">
+        <div class="min-w-0">
+          <h3 id="cert-modal-title" class="font-sans text-base font-semibold leading-snug text-[var(--text)] sm:text-lg">
+            {firstCert.title}
+          </h3>
+          <p id="cert-modal-meta" class="mt-0.5 font-mono text-xs text-[var(--text-dim)]">
+            {firstCert.org} • {firstCert.date}
+          </p>
+        </div>
+
+        <div class="flex shrink-0 items-center gap-2">
+          <span
+            id="cert-modal-counter"
+            class="rounded-[var(--radius-sm)] border border-[var(--line)] bg-[var(--surface-2)] px-2.5 py-1 font-mono text-xs text-[var(--accent)]"
+          >
+            01 / 01
+          </span>
+          <button
+            id="cert-modal-close"
+            type="button"
+            aria-label={t(locale, "about.certGallery.closeLabel")}
+            class="cursor-pointer rounded-[var(--radius-sm)] border border-[var(--line)] bg-[var(--surface-2)] px-2.5 py-1 font-mono text-xs text-[var(--text)] hover:border-[var(--accent)]"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="relative flex items-center justify-center bg-[var(--bg)] p-3 sm:p-5">
+        <button
+          id="cert-modal-prev"
+          type="button"
+          aria-label={t(locale, "about.certGallery.prevSlide")}
+          class="hidden cursor-pointer items-center justify-center rounded-[var(--radius-md)] border border-[var(--line)] bg-[var(--surface)]/95 px-3 py-2 font-mono text-sm text-[var(--text)] shadow-md transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)] absolute left-3 sm:left-5 z-10"
+        >
+          ←
+        </button>
+
+        <img
+          id="cert-modal-img"
+          src={firstCert.thumb.src}
+          alt={firstCert.title}
+          width={firstCert.thumb.width}
+          height={firstCert.thumb.height}
+          class="mx-auto max-h-[64vh] w-auto max-w-full rounded-[var(--radius-md)] border border-[var(--line)] bg-white object-contain shadow-md"
+        />
+
+        <button
+          id="cert-modal-next"
+          type="button"
+          aria-label={t(locale, "about.certGallery.nextSlide")}
+          class="hidden cursor-pointer items-center justify-center rounded-[var(--radius-md)] border border-[var(--line)] bg-[var(--surface)]/95 px-3 py-2 font-mono text-sm text-[var(--text)] shadow-md transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)] absolute right-3 sm:right-5 z-10"
+        >
+          →
+        </button>
+      </div>
+
+      <div
+        id="cert-modal-thumbs"
+        class="hidden flex-wrap items-center justify-center gap-2 border-t border-[var(--line)] bg-[var(--surface)] px-4 py-3"
+      ></div>
+    </dialog>
+  )}
+</section>
+
+<script>
+  interface CertSlide {
+    src: string;
+    width: number;
+    height: number;
+  }
+
+  interface CertItem {
+    id: string;
+    row: number;
+    category: string;
+    title: string;
+    org: string;
+    date: string;
+    credentialId: string;
+    thumb: CertSlide;
+    slides: CertSlide[];
+  }
+
+  function setupCertificateLightbox() {
+    const dialog = document.getElementById("cert-lightbox") as HTMLDialogElement | null;
+    if (!dialog) return;
+
+    let certs: CertItem[] = [];
+    try {
+      certs = JSON.parse(dialog.dataset.certificates || "[]");
+    } catch {
+      certs = [];
+    }
+    if (!certs.length) return;
+
+    const certMap = new Map<string, CertItem>(certs.map((c) => [c.id, c]));
+    const credLabel = dialog.dataset.credentialLabel || "ID";
+    const titleEl = document.getElementById("cert-modal-title");
+    const metaEl = document.getElementById("cert-modal-meta");
+    const counterEl = document.getElementById("cert-modal-counter");
+    const imgEl = document.getElementById("cert-modal-img") as HTMLImageElement | null;
+    const prevBtn = document.getElementById("cert-modal-prev");
+    const nextBtn = document.getElementById("cert-modal-next");
+    const closeBtn = document.getElementById("cert-modal-close");
+    const thumbsEl = document.getElementById("cert-modal-thumbs");
+
+    let activeCert: CertItem | null = null;
+    let activeSlideIdx = 0;
+
+    const renderSlide = (idx: number) => {
+      if (!activeCert || !activeCert.slides.length) return;
+      const total = activeCert.slides.length;
+      activeSlideIdx = ((idx % total) + total) % total;
+      const slide = activeCert.slides[activeSlideIdx];
+
+      if (imgEl) {
+        imgEl.src = slide.src;
+        imgEl.alt = `${activeCert.title} (${activeSlideIdx + 1}/${total})`;
+        imgEl.width = slide.width;
+        imgEl.height = slide.height;
+      }
+
+      if (counterEl) {
+        counterEl.textContent = `${String(activeSlideIdx + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
+      }
+
+      if (thumbsEl) {
+        Array.from(thumbsEl.children).forEach((child, i) => {
+          const isCurrent = i === activeSlideIdx;
+          child.classList.toggle("border-[var(--accent)]", isCurrent);
+          child.classList.toggle("ring-2", isCurrent);
+          child.classList.toggle("ring-[var(--accent)]/40", isCurrent);
+          child.classList.toggle("opacity-60", !isCurrent);
+          child.classList.toggle("border-[var(--line)]", !isCurrent);
+        });
+      }
+    };
+
+    const openCert = (certId: string) => {
+      const cert = certMap.get(certId);
+      if (!cert) return;
+      activeCert = cert;
+
+      if (titleEl) titleEl.textContent = cert.title;
+      if (metaEl) {
+        const baseMeta = `${cert.org} • ${cert.date}`;
+        metaEl.textContent = cert.credentialId ? `${baseMeta} • ${credLabel}: ${cert.credentialId}` : baseMeta;
+      }
+
+      const multi = cert.slides.length > 1;
+      if (prevBtn) {
+        prevBtn.classList.toggle("hidden", !multi);
+        prevBtn.classList.toggle("inline-flex", multi);
+      }
+      if (nextBtn) {
+        nextBtn.classList.toggle("hidden", !multi);
+        nextBtn.classList.toggle("inline-flex", multi);
+      }
+
+      if (thumbsEl) {
+        thumbsEl.innerHTML = "";
+        thumbsEl.classList.toggle("hidden", !multi);
+        thumbsEl.classList.toggle("flex", multi);
+
+        if (multi) {
+          cert.slides.forEach((s, i) => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className =
+              "group relative h-14 w-20 cursor-pointer overflow-hidden rounded-[var(--radius-sm)] border border-[var(--line)] bg-white p-0.5 transition-all hover:opacity-100";
+            const thumbImg = document.createElement("img");
+            thumbImg.src = s.src;
+            thumbImg.alt = `${cert.title} ${i + 1}`;
+            thumbImg.width = s.width;
+            thumbImg.height = s.height;
+            thumbImg.className = "h-full w-full object-contain";
+            const numBadge = document.createElement("span");
+            numBadge.textContent = String(i + 1).padStart(2, "0");
+            numBadge.className =
+              "pointer-events-none absolute bottom-0.5 right-0.5 rounded bg-black/75 px-1 font-mono text-[10px] text-white";
+            btn.appendChild(thumbImg);
+            btn.appendChild(numBadge);
+            btn.addEventListener("click", () => renderSlide(i));
+            thumbsEl.appendChild(btn);
+          });
+        }
+      }
+
+      renderSlide(0);
+      if (!dialog.open) dialog.showModal();
+    };
+
+    document.querySelectorAll<HTMLElement>("[data-cert-open]").forEach((trigger) => {
+      if (trigger.dataset.certBound === "true") return;
+      trigger.dataset.certBound = "true";
+      trigger.addEventListener("click", () => {
+        const id = trigger.dataset.certOpen;
+        if (id) openCert(id);
+      });
+    });
+
+    if (dialog.dataset.bound !== "true") {
+      dialog.dataset.bound = "true";
+      prevBtn?.addEventListener("click", () => renderSlide(activeSlideIdx - 1));
+      nextBtn?.addEventListener("click", () => renderSlide(activeSlideIdx + 1));
+      closeBtn?.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", (ev) => {
+        if (ev.target === dialog) dialog.close();
+      });
+      dialog.addEventListener("keydown", (ev) => {
+        if (!activeCert || activeCert.slides.length <= 1) return;
+        if (ev.key === "ArrowLeft") {
+          ev.preventDefault();
+          renderSlide(activeSlideIdx - 1);
+        } else if (ev.key === "ArrowRight") {
+          ev.preventDefault();
+          renderSlide(activeSlideIdx + 1);
+        }
+      });
+    }
+  }
+
+  setupCertificateLightbox();
+  document.addEventListener("astro:after-swap", setupCertificateLightbox);
+</script>

@@ -1,0 +1,777 @@
+{
+  "items": [
+    {
+      "id": "bangkit-mobile-2023",
+      "row": 1,
+      "category": "featured",
+      "title": "Bangkit Academy 2023 — Mobile Development",
+      "org": "Bangkit Academy (Google, GoTo, Traveloka)",
+      "date": "Jan 2024",
+      "credentialId": "BA23/GRAD/XXIV-01/A246BSY2576",
+      "thumb": {
+        "src": "/images/certificates/bangkit-mobile-2023/page-1.webp",
+        "width": 1280,
+        "height": 943
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/bangkit-mobile-2023/page-1.webp",
+          "width": 1280,
+          "height": 943
+        }
+      ]
+    },
+    {
+      "id": "bnsp-network-admin",
+      "row": 1,
+      "category": "featured",
+      "title": "Sertifikat Kompetensi — Network Administrator Muda",
+      "org": "BNSP / LSP Informatika",
+      "date": "Des 2021",
+      "credentialId": "61100 2522 14571 2021",
+      "thumb": {
+        "src": "/images/certificates/bnsp-network-admin/page-1.webp",
+        "width": 1200,
+        "height": 1698
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/bnsp-network-admin/page-1.webp",
+          "width": 1200,
+          "height": 1698
+        }
+      ]
+    },
+    {
+      "id": "its-html5-certiport",
+      "row": 1,
+      "category": "featured",
+      "title": "IT Specialist — HTML5 Application Development",
+      "org": "Certiport / CertNexus / Pearson VUE",
+      "date": "Jul 2022",
+      "credentialId": "naMW-uT6W",
+      "thumb": {
+        "src": "/images/certificates/its-html5-certiport/page-1.webp",
+        "width": 1287,
+        "height": 994
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/its-html5-certiport/page-1.webp",
+          "width": 1287,
+          "height": 994
+        }
+      ]
+    },
+    {
+      "id": "vsga-junior-web-dev",
+      "row": 1,
+      "category": "featured",
+      "title": "VSGA Kominfo — Junior Web Developer (24 JP)",
+      "org": "Digital Talent Scholarship — Kominfo",
+      "date": "Sep 2023",
+      "credentialId": "19370511140-28/VSGA/BLSDM.Kominfo/2023",
+      "thumb": {
+        "src": "/images/certificates/vsga-junior-web-dev/page-1.webp",
+        "width": 1286,
+        "height": 909
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/vsga-junior-web-dev/page-1.webp",
+          "width": 1286,
+          "height": 909
+        },
+        {
+          "src": "/images/certificates/vsga-junior-web-dev/page-2.webp",
+          "width": 1286,
+          "height": 909
+        }
+      ]
+    },
+    {
+      "id": "figma-camp-batch-2",
+      "row": 1,
+      "category": "featured",
+      "title": "UI/UX Design Training Program with Figma",
+      "org": "Figma Camp Indonesia (Batch 2)",
+      "date": "Mar 2025",
+      "credentialId": "",
+      "thumb": {
+        "src": "/images/certificates/figma-camp-batch-2/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/figma-camp-batch-2/page-1.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "bwa-laravel-filament-react",
+      "row": 1,
+      "category": "featured",
+      "title": "Laravel 11, Filament, React, TypeScript: Web Food Recipes",
+      "org": "BuildWithAngga",
+      "date": "Okt 2024",
+      "credentialId": "s51SxwG6MR",
+      "thumb": {
+        "src": "/images/certificates/bwa-laravel-filament-react/page-1.webp",
+        "width": 1286,
+        "height": 909
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/bwa-laravel-filament-react/page-1.webp",
+          "width": 1286,
+          "height": 909
+        }
+      ]
+    },
+    {
+      "id": "bwa-android-figma-xml",
+      "row": 1,
+      "category": "featured",
+      "title": "Android App Development: Figma to Android XML Food App",
+      "org": "BuildWithAngga",
+      "date": "Feb 2024",
+      "credentialId": "HzPRS7vSIu",
+      "thumb": {
+        "src": "/images/certificates/bwa-android-figma-xml/page-1.webp",
+        "width": 1286,
+        "height": 909
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/bwa-android-figma-xml/page-1.webp",
+          "width": 1286,
+          "height": 909
+        }
+      ]
+    },
+    {
+      "id": "pbk-pemateri-web-dev",
+      "row": 1,
+      "category": "featured",
+      "title": "Pemateri Workshop — Journey Into Web Development",
+      "org": "Paguyuban Barudak Komputer (PBK)",
+      "date": "Okt 2023",
+      "credentialId": "004/HUBNAL-PBK/PAN-WORKSHOP/01/001/X/2023",
+      "thumb": {
+        "src": "/images/certificates/pbk-pemateri-web-dev/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/pbk-pemateri-web-dev/page-1.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-android-expert",
+      "row": 1,
+      "category": "dicoding",
+      "title": "Menjadi Android Developer Expert",
+      "org": "Dicoding Indonesia",
+      "date": "Mei 2024",
+      "credentialId": "98XWLR36WZM3",
+      "thumb": {
+        "src": "/images/certificates/dicoding-android-expert/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-android-expert/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-android-expert/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-android-expert/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-android-intermediate",
+      "row": 1,
+      "category": "dicoding",
+      "title": "Belajar Pengembangan Aplikasi Android Intermediate",
+      "org": "Dicoding Indonesia",
+      "date": "Nov 2023",
+      "credentialId": "L4PQ8NYE7ZO1",
+      "thumb": {
+        "src": "/images/certificates/dicoding-android-intermediate/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-android-intermediate/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-android-intermediate/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-android-intermediate/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-android-compose",
+      "row": 1,
+      "category": "dicoding",
+      "title": "Belajar Membuat Aplikasi Android dengan Jetpack Compose",
+      "org": "Dicoding Indonesia",
+      "date": "Okt 2023",
+      "credentialId": "1RXY07GW1ZVM",
+      "thumb": {
+        "src": "/images/certificates/dicoding-android-compose/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-android-compose/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-android-compose/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-android-compose/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-android-fundamental",
+      "row": 1,
+      "category": "dicoding",
+      "title": "Belajar Fundamental Aplikasi Android",
+      "org": "Dicoding Indonesia",
+      "date": "Des 2023",
+      "credentialId": "JLX12390NZ72",
+      "thumb": {
+        "src": "/images/certificates/dicoding-android-fundamental/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-android-fundamental/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-android-fundamental/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-android-fundamental/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-flutter-pemula",
+      "row": 1,
+      "category": "dicoding",
+      "title": "Belajar Membuat Aplikasi Flutter untuk Pemula",
+      "org": "Dicoding Indonesia",
+      "date": "Sep 2024",
+      "credentialId": "EYX4V40JJZDL",
+      "thumb": {
+        "src": "/images/certificates/dicoding-flutter-pemula/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-flutter-pemula/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-flutter-pemula/page-2.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-dasar-ai",
+      "row": 1,
+      "category": "dicoding",
+      "title": "Belajar Dasar AI",
+      "org": "Dicoding Indonesia",
+      "date": "Sep 2024",
+      "credentialId": "1RXYL8379PVM",
+      "thumb": {
+        "src": "/images/certificates/dicoding-dasar-ai/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-dasar-ai/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-dasar-ai/page-2.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-financial-literacy",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Introduction to Financial Literacy",
+      "org": "Dicoding Indonesia",
+      "date": "Des 2025",
+      "credentialId": "N9ZO2RK86PG5",
+      "thumb": {
+        "src": "/images/certificates/dicoding-financial-literacy/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-financial-literacy/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-financial-literacy/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-financial-literacy/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-dart",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Memulai Pemrograman dengan Dart",
+      "org": "Dicoding Indonesia",
+      "date": "Sep 2024",
+      "credentialId": "KEXL1R1W0XG2",
+      "thumb": {
+        "src": "/images/certificates/dicoding-dart/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-dart/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-dart/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-dart/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-c",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Memulai Pemrograman Dengan C",
+      "org": "Dicoding Indonesia",
+      "date": "Apr 2024",
+      "credentialId": "ERZR14W9OZYV",
+      "thumb": {
+        "src": "/images/certificates/dicoding-c/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-c/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-c/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-c/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-java",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Memulai Pemrograman Dengan Java",
+      "org": "Dicoding Indonesia",
+      "date": "Apr 2024",
+      "credentialId": "2VX3R2N03ZYQ",
+      "thumb": {
+        "src": "/images/certificates/dicoding-java/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-java/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-java/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-java/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-ux-design",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Belajar Dasar UX Design",
+      "org": "Dicoding Indonesia",
+      "date": "Mar 2024",
+      "credentialId": "QLZ94W1E9P5D",
+      "thumb": {
+        "src": "/images/certificates/dicoding-ux-design/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-ux-design/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-ux-design/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-ux-design/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-android-pemula",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Belajar Membuat Aplikasi Android untuk Pemula",
+      "org": "Dicoding Indonesia",
+      "date": "Sep 2023",
+      "credentialId": "07Z68K91YXQR",
+      "thumb": {
+        "src": "/images/certificates/dicoding-android-pemula/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-android-pemula/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-android-pemula/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-android-pemula/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-kotlin",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Memulai Pemrograman dengan Kotlin",
+      "org": "Dicoding Indonesia",
+      "date": "Agu 2023",
+      "credentialId": "4EXGNMEL9ZRL",
+      "thumb": {
+        "src": "/images/certificates/dicoding-kotlin/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-kotlin/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-kotlin/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-kotlin/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-pengembang-software",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Memulai Dasar Pemrograman untuk Menjadi Pengembang Software",
+      "org": "Dicoding Indonesia",
+      "date": "Agu 2023",
+      "credentialId": "JLX1D6Y15Z72",
+      "thumb": {
+        "src": "/images/certificates/dicoding-pengembang-software/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-pengembang-software/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-pengembang-software/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-pengembang-software/page-3.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-pengembang-software/page-4.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-solid",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Belajar Prinsip Pemrograman SOLID",
+      "org": "Dicoding Indonesia",
+      "date": "Agu 2023",
+      "credentialId": "N9ZO61M18XG5",
+      "thumb": {
+        "src": "/images/certificates/dicoding-solid/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-solid/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-solid/page-2.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-logic-101",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Pengenalan ke Logika Pemrograman (Programming Logic 101)",
+      "org": "Dicoding Indonesia",
+      "date": "Agu 2023",
+      "credentialId": "53XEN7JNYXRN",
+      "thumb": {
+        "src": "/images/certificates/dicoding-logic-101/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-logic-101/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-logic-101/page-2.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-git-github",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Belajar Dasar Git dengan GitHub",
+      "org": "Dicoding Indonesia",
+      "date": "Agu 2023",
+      "credentialId": "1RXY6VKR3ZVM",
+      "thumb": {
+        "src": "/images/certificates/dicoding-git-github/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-git-github/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-git-github/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-git-github/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-frontend-pemula",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Belajar Membuat Front-End Web untuk Pemula",
+      "org": "Dicoding Indonesia",
+      "date": "Agu 2022",
+      "credentialId": "4EXG5R4Q1XRL",
+      "thumb": {
+        "src": "/images/certificates/dicoding-frontend-pemula/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-frontend-pemula/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-frontend-pemula/page-2.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-javascript",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Belajar Dasar Pemrograman JavaScript",
+      "org": "Dicoding Indonesia",
+      "date": "Jul 2022",
+      "credentialId": "72ZDOJ46JXYW",
+      "thumb": {
+        "src": "/images/certificates/dicoding-javascript/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-javascript/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-javascript/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-javascript/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    },
+    {
+      "id": "dicoding-dasar-web",
+      "row": 2,
+      "category": "dicoding",
+      "title": "Belajar Dasar Pemrograman Web",
+      "org": "Dicoding Indonesia",
+      "date": "Jul 2022",
+      "credentialId": "JLX1GVW16Z72",
+      "thumb": {
+        "src": "/images/certificates/dicoding-dasar-web/page-1.webp",
+        "width": 1400,
+        "height": 990
+      },
+      "slides": [
+        {
+          "src": "/images/certificates/dicoding-dasar-web/page-1.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-dasar-web/page-2.webp",
+          "width": 1400,
+          "height": 990
+        },
+        {
+          "src": "/images/certificates/dicoding-dasar-web/page-3.webp",
+          "width": 1400,
+          "height": 990
+        }
+      ]
+    }
+  ]
+}
