@@ -25,8 +25,8 @@
         "id": "Rekayasa aplikasi Android native berbasis Kotlin dan Jetpack Compose dengan arsitektur MVVM, sinkronisasi offline, dan notifikasi real-time.",
         "en": "Native Android engineering in Kotlin and Jetpack Compose utilizing clean MVVM architecture, offline caching, and push workflows."
       },
-      "stack": ["Kotlin", "Jetpack Compose", "Flutter", "Dart", "MVVM", "Room DB", "CameraX", "Firebase FCM", "REST API"],
-      "evidenceSlugs": ["smart-attendance-ai", "salat-detection", "cerita-rakyat-nusantara"]
+      "stack": ["Kotlin", "Jetpack Compose", "Flutter", "Dart", "Unity 2D", "C#", "MVVM", "Room DB", "CameraX", "Firebase FCM", "REST API"],
+      "evidenceSlugs": ["smart-attendance-ai", "salat-detection", "cerita-rakyat-nusantara", "belajar-membaca-unity"]
     },
     {
       "id": "iot-realtime",
@@ -54,7 +54,7 @@
         "en": "Training YOLO11 object detection pipelines, face recognition with liveness validation, and quantizing TFLite models for on-device Android inference."
       },
       "stack": ["Python", "YOLO11", "TensorFlow Lite", "OpenCV", "Face Recognition", "Liveness Check"],
-      "evidenceSlugs": ["vss-surveillance-platform", "smart-attendance-ai", "salat-detection"]
+      "evidenceSlugs": ["vss-surveillance-platform", "smart-attendance-ai", "salat-detection", "belajar-membaca-unity"]
     },
     {
       "id": "product-design",
@@ -68,7 +68,7 @@
         "en": "Structuring user flows, token-driven design systems, interactive Figma prototypes, and WCAG 2.2 AA accessibility compliance."
       },
       "stack": ["Figma", "Design Tokens", "Information Architecture", "Prototyping", "WCAG 2.2 AA"],
-      "evidenceSlugs": ["techop-id", "salat-detection", "cerita-rakyat-nusantara"]
+      "evidenceSlugs": ["techop-id", "salat-detection", "cerita-rakyat-nusantara", "belajar-membaca-unity"]
     },
     {
       "id": "delivery-docs",

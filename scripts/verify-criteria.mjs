@@ -48,7 +48,8 @@ const workSlugs = [
   "smart-attendance-ai",
   "techop-id",
   "salat-detection",
-  "cerita-rakyat-nusantara"
+  "cerita-rakyat-nusantara",
+  "belajar-membaca-unity"
 ];
 
 const noteSlugs = [

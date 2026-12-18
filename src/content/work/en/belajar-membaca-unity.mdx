@@ -1,0 +1,116 @@
+---
+title: "Belajar Membaca — Indonesian Reading App (Unity · Rabin-Karp)"
+slug: "belajar-membaca-unity"
+locale: "en"
+summary: "Unity 2D & C# Android reading app with custom 2D assets, Speech Recognition, Rabin-Karp scoring, and Firebase Auth/Firestore for Grade 1."
+category: ["android", "ai", "uiux"]
+role: "Unity 2D, C# & Firebase Engineer · Custom 2D Asset Designer"
+year: 2025
+duration: "2024–2025 · B.Sc. Thesis Project (SDN 4 Cijoho Landeuh)"
+client: "SDN 4 Cijoho Landeuh · Faculty of Computer Science, Universitas Kuningan"
+stack: ["Unity 2D (2022.3)", "C#", "Firebase Auth", "Cloud Firestore", "Rabin-Karp Algorithm", "Speech Recognition (Hugging Face)", "Custom 2D Assets (Photoshop)"]
+cover: "/images/work/belajar-membaca/banner.jpg"
+coverAlt: "Belajar Membaca Unity 2D app banner displaying Student Dashboard, Voice Reading Exercise, and Session Score screens"
+draft: false
+metrics:
+  - label: "Teacher UAT"
+    value: "94.44%"
+    note: "85/90 score across Grade 1A & 1B teachers — Highly Feasible"
+  - label: "Grade-1 Student UAT"
+    value: "100%"
+    note: "Field trial with 34 students at SDN 4 Cijoho Landeuh (1530/1530)"
+  - label: "Blackbox Testing"
+    value: "31 Cases"
+    note: "20 Teacher + 11 Student scenarios — 100% Valid"
+  - label: "UI Coverage"
+    value: "41 Screens"
+    note: "1 Sign In, 10 Student, & 30 Teacher CRUD screens"
+  - label: "Scoring Engine"
+    value: "Rabin-Karp"
+    note: "Preprocessing, k-gram (k=4), rolling hash, & Dice similarity %"
+  - label: "2D Visual Assets"
+    value: "100% Custom"
+    note: "Logo, buttons, speech bubbles, & UI crafted from scratch in Photoshop"
+links: {}
+architecture:
+  title: "Unity 2D + Speech Recognition + Rabin-Karp ↔ Firebase Architecture"
+  caption: "Spoken reading attempts are captured via Android mic in Unity 2D, transcribed via Speech Recognition, scored by the C# Rabin-Karp engine, and persisted to Cloud Firestore."
+  nodes:
+    - { id: "ui", label: "Unity 2D + Custom UI", sub: "C# · Student & Teacher Views (41 Screens)", group: "input" }
+    - { id: "mic", label: "Mic Audio Capture", sub: "Unity Audio Recording (.wav)", group: "core" }
+    - { id: "stt", label: "Speech Recognition", sub: "Speech-to-Text (Hugging Face)", group: "core" }
+    - { id: "rk", label: "Rabin-Karp Engine (C#)", sub: "Case Folding · k-gram (k=4) · Hash & %", group: "core" }
+    - { id: "fb", label: "Firebase Auth & Firestore", sub: "Role Routing, Exercises, & Score History", group: "storage" }
+  edges:
+    - { from: "ui", to: "mic", label: "Start / Stop Mic" }
+    - { from: "mic", to: "stt", label: "Upload Audio" }
+    - { from: "stt", to: "rk", label: "Transcript Text" }
+    - { from: "rk", to: "ui", label: "Similarity Score %" }
+    - { from: "ui", to: "fb", label: "Auth & Save Scores" }
+  mermaid: |
+    flowchart LR
+      A["Unity 2D App (C# + Custom 2D Assets)"] -->|"Mic Capture"| B["Speech Recognition (Hugging Face STT)"]
+      B -->|"Spoken Transcript"| C["Rabin-Karp Scoring Engine (k=4, Hash, Dice %)"]
+      C -->|"Similarity Score %"| A
+      A <-->|"Auth & Real-Time CRUD"| D["Firebase Auth & Cloud Firestore (Teacher + Student)"]
+gallery:
+  - src: "/images/work/belajar-membaca/banner.jpg"
+    alt: "Belajar Membaca Unity 2D app banner featuring Student Dashboard, Voice Reading Exercise, and Final Score screens"
+    caption: "Belajar Membaca Banner — Unity 2D + C# + Firebase educational app with custom-crafted 2D visual assets and automated Rabin-Karp grading."
+    width: 1280
+    height: 720
+  - src: "/images/work/belajar-membaca/showcase-siswa-latihan.png"
+    alt: "Four student practice screens: Firebase Sign In, Student Dashboard, Confirmation Prompt, and Voice Exercise"
+    caption: "Student Practice Flow (4 Core Screens): Firebase Auth Sign In → Student Dashboard → Confirmation Prompt → Voice Reading & Rabin-Karp Check."
+    width: 1280
+    height: 720
+  - src: "/images/work/belajar-membaca/showcase-siswa-skor.png"
+    alt: "Four student outcome screens: Final Session Score, Reading Materials List, Score History, and Score Detail"
+    caption: "Automated Scores & Learning Materials: Final session percentage cards, reading material library, and timestamped Firestore score history."
+    width: 1280
+    height: 720
+  - src: "/images/work/belajar-membaca/showcase-guru-panel.png"
+    alt: "Three teacher CMS screens: 9-Menu Teacher Dashboard, Exercise Manager, and Student Directory"
+    caption: "Teacher CMS Panel (Firestore CRUD): 9-menu classroom console to manage exercises with audio cues, classes, academic years, and student rosters."
+    width: 1280
+    height: 720
+featured: true
+order: 6
+---
+
+## Context
+
+**Belajar Membaca** is an Android educational app built with **Unity 2D (2022.3 LTS)**, **C#**, and **Firebase (Auth & Cloud Firestore)** as an applied Informatics Engineering B.Sc. thesis project in collaboration with **SDN 4 Cijoho Landeuh**.
+
+In Grade 1 classrooms, teachers previously coached students to read words and sentences one by one from printed textbooks—consuming scarce class time while leaving early learners without an automated practice tool they can use independently at home with parents.
+
+## Problem Statement
+
+1. **One-by-One Manual Listening Bottleneck** — Listening to every first grader recite lines individually slows classroom pacing and limits feedback frequency.
+2. **Brittle Exact-Match Grading** — When a child reads *"kita punya buku"* instead of *"kita punya banyak buku"*, naive string equality (`==`) assigns 0% instead of fairly measuring partial phrase accuracy.
+3. **Child-Friendly UI + Teacher CRUD Separation** — Six- and seven-year-old learners require oversized high-contrast controls without visual clutter, whereas teachers need a structured panel to manage reading prompts, study materials, classes, academic years, students, and score history.
+
+## Engineering Approach & Custom 2D Asset Craftsmanship
+
+- **Unity 2D + C# Core Implementation**: Screen orchestration, microphone capture, sequential exercise controls (*Play → Start → Stop → Submit → Next*), and REST API calls are written cleanly in C# inside Unity 2022.3.22f1.
+- **100% Custom-Designed 2D Assets (Photoshop)**: Rather than relying on generic UI packs, all graphical elements were illustrated and composed from scratch—including the custom **Belajar Membaca** logotype, dual speech bubbles differentiating target prompts from spoken output, high-contrast tactile buttons (`#00B8D9` cyan & `#FFA93A` warm orange), rounded score cards, and playful yet legible typography tailored for first-grade learners.
+- **Dual-Role Firebase Backend**: `Firebase Auth` routes users upon login between the **Student Flow** (10 screens: voice reading practice, material viewer, and score history) and the **Teacher CMS** (30 screens across a 9-item dashboard managing Exercises, Classes, Academic Years, Students, Materials, and student progress in `Cloud Firestore`).
+
+## C# Rabin-Karp Evaluation Pipeline
+
+Whenever a student taps **Submit**, the C# grading pipeline executes automatically:
+
+1. **Audio Capture & Transcription**: Unity records spoken audio from the Android microphone and sends it to Speech Recognition (Hugging Face STT) to obtain a text transcript.
+2. **Preprocessing**: Both the reference prompt and student transcript undergo case-folding normalization and whitespace/punctuation cleanup.
+3. **K-Gram Parsing (`k = 4`) & Rolling Hash (`a = 2`)**: Strings are tokenized into 4-character substrings and hashed using a base-2 polynomial hash.
+4. **Dice Similarity Percentage**: Matching hashes (`sameHashCount`) are compared against total k-grams across both strings. For *"kita punya banyak buku"* (`16` k-grams) vs *"kita punya buku"* (`10` k-grams) with `8` shared hashes, the system produces **`61.54%`** similarity.
+
+## Field Validation & Test Outcomes
+
+Evaluated on real Android devices with teachers and first-grade students at **SDN 4 Cijoho Landeuh**:
+
+- **Blackbox Testing (31 Cases)**: All **20 Teacher scenarios** (Firebase Auth routing, 9-menu dashboard, Firestore CRUD, score inspection) and **11 Student scenarios** passed **100% Valid**.
+- **Whitebox Testing (Cyclomatic Complexity)**: Flowgraph path verification confirmed full branch coverage across k-gram generation, hashing, and similarity calculation in C#.
+- **User Acceptance Testing (UAT)**:
+  - **Teachers (Grade 1A & 1B, 2 respondents):** achieved **`85 / 90` (`94.44%`)** — rated **Highly Feasible**.
+  - **Students (Grade 1, 34 respondents):** achieved **`1530 / 1530` (`100%`)** — validating that the custom 2D assets and automated feedback make independent reading practice intuitive and engaging.

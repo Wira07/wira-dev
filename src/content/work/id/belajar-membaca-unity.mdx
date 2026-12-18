@@ -1,0 +1,116 @@
+---
+title: "Belajar Membaca — Aplikasi Edukasi Bahasa Indonesia (Unity · Rabin-Karp)"
+slug: "belajar-membaca-unity"
+locale: "id"
+summary: "Aplikasi Android Unity 2D & C# dengan aset 2D custom, Speech Recognition, penilaian Rabin-Karp, serta Firebase Auth/Firestore untuk kelas 1 SD."
+category: ["android", "ai", "uiux"]
+role: "Unity 2D, C# & Firebase Engineer · Custom 2D Asset Designer"
+year: 2025
+duration: "2024–2025 · Skripsi S1 Teknik Informatika (SDN 4 Cijoho Landeuh)"
+client: "SDN 4 Cijoho Landeuh · Fakultas Ilmu Komputer Universitas Kuningan"
+stack: ["Unity 2D (2022.3)", "C#", "Firebase Auth", "Cloud Firestore", "Rabin-Karp Algorithm", "Speech Recognition (Hugging Face)", "Custom 2D Assets (Photoshop)"]
+cover: "/images/work/belajar-membaca/banner.jpg"
+coverAlt: "Banner aplikasi Belajar Membaca Unity 2D menampilkan layar Dashboard Siswa, Latihan Suara Rabin-Karp, dan Skor Akhir Sesi"
+draft: false
+metrics:
+  - label: "UAT Guru"
+    value: "94.44%"
+    note: "Skor 85/90 dari 2 guru kelas 1A & 1B — Sangat Layak"
+  - label: "UAT Siswa Kelas 1"
+    value: "100%"
+    note: "Uji lapangan 34 siswa SDN 4 Cijoho Landeuh (1530/1530)"
+  - label: "Pengujian Blackbox"
+    value: "31 Skenario"
+    note: "20 skenario Guru + 11 skenario Siswa — 100% Valid"
+  - label: "Cakupan Antarmuka"
+    value: "41 Layar"
+    note: "1 Sign In, 10 layar Siswa, 30 layar Guru + 9 menu CRUD"
+  - label: "Algoritma Penilaian"
+    value: "Rabin-Karp"
+    note: "Preprocessing, k-gram (k=4), rolling hash, & Dice similarity %"
+  - label: "Aset Visual 2D"
+    value: "100% Custom"
+    note: "Logo, tombol, gelembung bicara, & UI didesain mandiri di Photoshop"
+links: {}
+architecture:
+  title: "Arsitektur Unity 2D + Speech Recognition + Rabin-Karp ↔ Firebase"
+  caption: "Suara bacaan siswa direkam melalui mikrofon Android di Unity 2D, dikonversi ke teks via Speech Recognition, dievaluasi di mesin C# Rabin-Karp, lalu riwayat skor disimpan ke Cloud Firestore."
+  nodes:
+    - { id: "ui", label: "Unity 2D + Aset Custom", sub: "C# · Antarmuka Siswa & Guru (41 Layar)", group: "input" }
+    - { id: "mic", label: "Rekam Suara Mikrofon", sub: "Unity Audio Capture (.wav)", group: "core" }
+    - { id: "stt", label: "Speech Recognition", sub: "Konversi Suara → Teks (Hugging Face)", group: "core" }
+    - { id: "rk", label: "Mesin Rabin-Karp (C#)", sub: "Case Folding · k-gram (k=4) · Hash & %", group: "core" }
+    - { id: "fb", label: "Firebase Auth & Firestore", sub: "Role Guru/Siswa, Soal, & Riwayat Skor", group: "storage" }
+  edges:
+    - { from: "ui", to: "mic", label: "Tekan Start/Stop" }
+    - { from: "mic", to: "stt", label: "Kirim Audio" }
+    - { from: "stt", to: "rk", label: "Teks Bacaan" }
+    - { from: "rk", to: "ui", label: "Skor Kemiripan %" }
+    - { from: "ui", to: "fb", label: "Auth & Simpan Skor" }
+  mermaid: |
+    flowchart LR
+      A["Unity 2D App (C# + Custom 2D Assets)"] -->|"Mic Capture"| B["Speech Recognition (Hugging Face STT)"]
+      B -->|"Teks Bacaan Siswa"| C["Mesin Evaluasi Rabin-Karp (k=4, Hash, Dice %)"]
+      C -->|"Skor Kemiripan %"| A
+      A <-->|"Auth & CRUD Real-Time"| D["Firebase Auth & Cloud Firestore (Guru + Siswa)"]
+gallery:
+  - src: "/images/work/belajar-membaca/banner.jpg"
+    alt: "Banner showcase aplikasi Belajar Membaca Unity 2D menampilkan Dashboard Siswa, Latihan Suara, dan Skor Akhir"
+    caption: "Banner Belajar Membaca — aplikasi edukasi Unity 2D + C# + Firebase dengan aset grafis buatan sendiri dan evaluasi otomatis Rabin-Karp."
+    width: 1280
+    height: 720
+  - src: "/images/work/belajar-membaca/showcase-siswa-latihan.png"
+    alt: "Empat layar alur latihan siswa: Sign In Firebase, Dashboard Siswa, Konfirmasi Latihan, dan Latihan Suara"
+    caption: "Alur Latihan Siswa (4 Layar Inti): Login Firebase Auth → Dashboard Siswa → Konfirmasi Latihan → Latihan Suara (Play/Start/Stop/Submit)."
+    width: 1280
+    height: 720
+  - src: "/images/work/belajar-membaca/showcase-siswa-skor.png"
+    alt: "Empat layar hasil belajar siswa: Skor Akhir Sesi, Daftar Materi, Riwayat Skor, dan Detail Riwayat Skor"
+    caption: "Skor Otomatis & Materi Siswa: Ringkasan skor total sesi (angka 72 / 85,5), daftar materi bacaan, dan histori latihan tersimpan di Firestore."
+    width: 1280
+    height: 720
+  - src: "/images/work/belajar-membaca/showcase-guru-panel.png"
+    alt: "Tiga layar panel guru: Dashboard Guru dengan 9 menu, Kelola Data Latihan, dan Kelola Data Siswa"
+    caption: "Panel Guru (CRUD Firestore): Dashboard 9 menu manajemen kelas, tambah/edit soal latihan beserta audio contoh, serta data siswa."
+    width: 1280
+    height: 720
+featured: true
+order: 6
+---
+
+## Konteks Proyek
+
+**Belajar Membaca** adalah aplikasi mobile edukasi berbasis Android yang dibangun menggunakan **Unity 2D (2022.3 LTS)**, bahasa pemrograman **C#**, dan backend **Firebase (Auth & Cloud Firestore)** sebagai proyek tugas akhir/skripsi S1 Teknik Informatika bersama **SDN 4 Cijoho Landeuh**.
+
+Di kelas 1 SD, guru selama ini melatih siswa membaca kata dan kalimat satu per satu secara bergiliran menggunakan buku paket cetak—sehingga waktu evaluasi di kelas sangat terbatas dan siswa belum memiliki media latihan mandiri yang mampu memeriksa ketepatan pelafalan mereka secara otomatis di rumah bersama orang tua.
+
+## Masalah yang Dipecahkan
+
+1. **Ketergantungan Penilaian Manual 1-on-1** — Guru harus menyimak tiap murid membaca per baris satu demi satu selama jam pelajaran yang sempit.
+2. **Evaluasi Teks Lisan yang Toleran terhadap Variasi Kata** — Ketika siswa membaca *"kita punya buku"* sementara kunci jawabannya adalah *"kita punya banyak buku"*, perbandingan string mentah (`==`) langsung memberi nilai nol alih-alih mengukur persentase kemiripan kalimat secara adil.
+3. **Antarmuka Ramah Anak Kelas 1 + Manajemen Data Guru** — Anak kelas 1 SD membutuhkan tombol besar kontras tinggi dengan teks minim distraksi, sementara guru tetap memerlukan panel lengkap untuk mengelola soal latihan, materi, kelas, tahun ajaran, siswa, dan riwayat skor.
+
+## Pendekatan Teknis & Aset 2D Buatan Sendiri
+
+- **Unity 2D + C# End-to-End Architecture**: Seluruh logika layar, pemrosesan audio mikrofon, transisi state latihan berurutan (*Play → Start → Stop → Submit → Next*), dan pemanggilan API dikodekan dalam C# di Unity 2022.3.22f1.
+- **100% Aset Visual 2D Didesain Mandiri (Photoshop)**: Alih-alih mengandalkan paket UI generik, seluruh identitas visual aplikasi dirancang dari nol—termasuk tipografi logo **Belajar Membaca**, gelembung percakapan (*speech bubble*) penanda soal vs teks hasil suara, tombol kontras tinggi (*cyan* `#00B8D9` & *oranye hangat* `#FFA93A`), kartu skor sudut membulat, serta tata letak khusus agar mudah dibaca siswa kelas 1 SD.
+- **Backend Dual-Role di Firebase**: `Firebase Auth` memisahkan rute login antara **Siswa** (10 layar: latihan membaca, daftar materi, riwayat skor & detail) dan **Guru** (30 layar: 9 menu dashboard mencakup CRUD Latihan, Kelas, Tahun Ajaran, Siswa, Materi, dan pemantauan Riwayat Skor di `Cloud Firestore`).
+
+## Mesin Evaluasi Rabin-Karp (C#)
+
+Pipeline penilaian di dalam skrip C# berjalan otomatis setiap siswa menekan tombol **Submit**:
+
+1. **Rekam & Konversi Suara**: Audio bacaan siswa direkam dari mikrofon Android lalu dikirim ke layanan *Speech Recognition* (Hugging Face STT) untuk menghasilkan transkrip teks.
+2. **Text Preprocessing**: Kalimat kunci dan teks bacaan siswa dibersihkan (*case folding* huruf kecil serta penghapusan spasi/tanda baca berlebih).
+3. **K-Gram Parsing (`k = 4`) & Rolling Hash (`a = 2`)**: String dipecah menjadi potongan substring 4 karakter lalu dihitung nilai hash-nya dengan fungsi rolling hash basis 2.
+4. **Hitung Kemiripan (Dice Similarity)**: Jumlah hash yang sama (`sameHashCount`) dibandingkan terhadap total *k-gram* kedua kalimat. Pada kasus *"kita punya banyak buku"* (`16` k-gram) vs *"kita punya buku"* (`10` k-gram) dengan `8` k-gram cocok, skor kemiripan tercatat **`61,54%`**.
+
+## Hasil Pengujian & Validasi Lapangan
+
+Aplikasi diuji langsung bersama guru dan siswa kelas 1 di **SDN 4 Cijoho Landeuh**:
+
+- **Pengujian Blackbox (31 Skenario)**: Seluruh **20 skenario Guru** (login Firebase Auth, dashboard 9 menu, CRUD Latihan/Kelas/Tahun Ajaran/Siswa/Materi, & riwayat skor) serta **11 skenario Siswa** dinyatakan **100% Valid**.
+- **Whitebox Testing (Cyclomatic Complexity)**: Analisis jalur independen pada fungsi utama `RabinKarp` memastikan seluruh alur logika parsing, hashing, dan perhitungan persentase berjalan konsisten.
+- **User Acceptance Testing (UAT)**:
+  - **Guru Kelas 1A & 1B (2 responden):** memperoleh total skor **`85 / 90` (`94,44%`)** — kategori **Sangat Layak**.
+  - **Siswa Kelas 1 (34 responden):** memperoleh total skor **`1530 / 1530` (`100%`)** — membuktikan antarmuka custom 2D mudah dipahami dan membantu siswa berlatih membaca secara mandiri.

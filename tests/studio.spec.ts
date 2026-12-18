@@ -35,7 +35,7 @@ test.describe("Wira Sukma Saputra — Acceptance Criteria Suite", () => {
   test("Work page category filtering filters cards dynamically", async ({ page }) => {
     await page.goto("/work");
     const allCards = page.locator("[data-work-card]");
-    await expect(allCards).toHaveCount(5);
+    await expect(allCards).toHaveCount(6);
 
     await page.locator('[data-work-filter="iot"]').click();
     const visibleCards = page.locator("[data-work-card]:not([hidden])");
